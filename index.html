@@ -2,218 +2,188 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1024, viewport-fit=cover">
-<title>Moda Fall – Portfolio Robotique</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moda Fall – Étudiant en robotique</title>
+<meta name="description" content="Portfolio de Moda Fall, étudiant en Licence Robotique : robots mobiles, drone, bras robotique, ROS 2 et vision par ordinateur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEF2F5;--ink:#12202B;--mute:#4C5F6E;--line:#C5D0D9;--acc:#1F4FD8;--sig:#F5B800;--card:#FFFFFF;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A24;--ink:#E8EEF3;--mute:#9FB1C0;--line:#26394A;--acc:#7FA2FF;--sig:#F5B800;--card:#14232F}}
-:root[data-theme="dark"]{--bg:#0E1A24;--ink:#E8EEF3;--mute:#9FB1C0;--line:#26394A;--acc:#7FA2FF;--sig:#F5B800;--card:#14232F}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-*{box-sizing:border-box}
-body{margin:0;min-width:900px;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
-h1,h2,h3{font-family:Archivo,"Arial Black",system-ui,sans-serif;line-height:1.1;margin:0}
-a{color:var(--acc)}
-a:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
-.wrap{max-width:860px;margin:0 auto;padding:0 22px}
-nav{display:flex;gap:24px;flex-wrap:wrap;padding:16px 0;font-weight:500;position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
-nav a:hover{border-color:var(--acc)}
-.hero{padding:40px 0 20px}
-.hero-top{display:grid;gap:24px;align-items:end}
-.photo{width:170px;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:6px;border:3px solid var(--ink);background:var(--line);display:block}
-@media all{.hero-top{grid-template-columns:1fr 220px}.photo{order:2;width:220px;justify-self:end}}
-.hero h1{font-weight:800;font-size:clamp(2.4rem,8vw,4.6rem);letter-spacing:-.02em}
-.hero p{max-width:34em;color:var(--mute);font-size:1.15rem;margin:18px 0 0}
-.track{display:block;width:100%;height:auto;margin:34px 0 0}
-section{padding:56px 0 8px}
-h2{font-weight:800;font-size:1.9rem;margin-bottom:26px;padding-bottom:10px;border-bottom:3px solid var(--ink)}
-.proj{border-bottom:1px solid var(--line)}
-.proj summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
-.proj summary::-webkit-details-marker{display:none}
-.proj summary::after{content:"+";font:800 1.7rem Archivo,sans-serif;color:var(--acc);line-height:1}
-.proj details[open] summary::after{content:"\2212"}
-.proj summary:hover h3{color:var(--acc)}
-.proj summary:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
-.proj .body{padding:0 0 26px;max-width:46em}
-.proj h3{font-size:1.35rem;transition:color .15s}
-.st{display:inline-block;margin-bottom:8px;font-size:.85rem;font-weight:500;padding:2px 10px;border-radius:99px;border:1.5px solid var(--acc);color:var(--acc);justify-self:start}
-.st.wip{border-color:var(--sig);background:var(--sig);color:#12202B}
-.proj p{margin:6px 0 10px;max-width:40em}
-.proj dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:10px 0 0;font-size:.97rem}
-.proj dt{font-weight:500}.proj dd{margin:0;color:var(--mute)}
-.todo{color:var(--mute);font-style:italic}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
-.skills h3{font-size:1.05rem;margin-bottom:6px}
-.skills p{margin:0;color:var(--mute)}
-.about{max-width:38em}
-.btn{display:inline-block;margin-top:8px;padding:12px 22px;background:var(--acc);color:#fff;font-weight:500;text-decoration:none;border-radius:6px}
-:root[data-theme="dark"] .btn{color:#0E1A24}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0E1A24}}
-.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
-.btn2{display:inline-block;margin:8px 0 0 12px;padding:10px 22px;border:2px solid var(--ink);color:var(--ink);font-weight:500;text-decoration:none;border-radius:6px}
-.btn2:hover{border-color:var(--acc);color:var(--acc)}
-.cta{margin-top:14px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
-.tags li{font-size:.88rem;padding:3px 11px;border:1.5px solid var(--line);border-radius:99px;background:var(--card)}
-.media{margin:0 0 14px;aspect-ratio:16/9;max-width:420px;display:flex;align-items:center;justify-content:center;border:2px dashed var(--line);border-radius:6px;color:var(--mute);font-size:.92rem;text-align:center;padding:12px}
-.media img{width:100%;height:100%;object-fit:cover;border-radius:4px}
-.media.has{border:0;padding:0;aspect-ratio:auto;display:block;max-width:460px}.media.has img{height:auto;display:block;border-radius:6px;border:1px solid var(--line)}.media figcaption{font-size:.8rem;color:var(--mute);margin-top:5px;text-align:left}
-.sub{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.sub h4{font-family:Archivo,"Arial Black",system-ui,sans-serif;font-weight:800;font-size:1.05rem;margin:0 0 8px}
-.cert{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cert b{font-family:Archivo,"Arial Black",system-ui,sans-serif;font-weight:800;font-size:1.1rem;display:block}
-.cert span{color:var(--mute);font-size:.95rem}
-.cert time{font-weight:500;color:var(--acc);white-space:nowrap}
-footer{margin-top:64px;padding:24px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.92rem}
-@media (prefers-reduced-motion:reduce){.bot{display:none}}
+:root{--paper:#F3F5F9;--ink:#0B1B33;--navy:#102445;--blue:#2457F5;--sig:#FFB400;--line:#D8DEE9;--mute:#56667E;--card:#fff;--r:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;margin:0;line-height:1.08;letter-spacing:-.02em}
+a{color:var(--blue)}a:focus-visible,summary:focus-visible{outline:3px solid var(--sig);outline-offset:3px;border-radius:4px}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(11,27,51,.92);backdrop-filter:blur(10px);color:#fff}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 1.15rem "Bricolage Grotesque",sans-serif;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--sig);color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:.95rem}
+.top nav{display:flex;gap:6px}
+.top nav a{color:#C9D5EA;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 12px;border-radius:8px}
+.top nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:76px 0 0;
+background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px}
+.hero:before{content:"";position:absolute;right:-160px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(36,87,245,.55),transparent)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero h1{font-weight:800;font-size:clamp(2.8rem,7vw,5.4rem)}
+.hero h1 span{display:block;color:var(--sig);font-size:.48em;font-weight:700;margin-top:14px;letter-spacing:-.01em}
+.hero p{max-width:34em;color:#B9C7DE;font-size:1.15rem;margin:24px 0 32px}
+.btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:600;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--sig);color:var(--ink)}.b2{border:1.5px solid rgba(255,255,255,.35);color:#fff;margin-left:10px}.b2:hover{border-color:#fff}
+.ph{position:relative;justify-self:end;width:min(100%,340px)}
+.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);background:var(--navy)}
+.ph:before,.ph:after{content:"";position:absolute;width:44px;height:44px;border:3px solid var(--sig)}
+.ph:before{left:-14px;top:-14px;border-right:0;border-bottom:0;border-top-left-radius:10px}
+.ph:after{right:-14px;bottom:-14px;border-left:0;border-top:0;border-bottom-right-radius:10px}
+.track{display:block;width:100%;height:auto;margin-top:56px}
+/* sections */
+section{padding:92px 0 0}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+h2{font-weight:800;font-size:clamp(2rem,4vw,2.8rem)}
+.head p{margin:0;color:var(--mute);max-width:26em}
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 18px 40px -18px rgba(11,27,51,.35);transform:translateY(-3px)}
+.card img{display:block;width:100%;height:240px;object-fit:cover;background:var(--navy)}
+.in{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.st{align-self:flex-start;font-size:.8rem;font-weight:600;padding:3px 12px;border-radius:99px;background:#E4ECFF;color:var(--blue);margin-bottom:12px}
+.card h3{font-size:1.5rem}.card p{margin:10px 0 18px;color:#2C3C55}
+dl{display:grid;grid-template-columns:78px 1fr;gap:8px 14px;margin:0 0 22px;font-size:.95rem;padding-top:16px;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;color:var(--mute)}
+.gh{margin-top:auto;font-weight:600;text-decoration:none;display:inline-flex;gap:8px;align-items:center}.gh:hover{text-decoration:underline}
+.wide{grid-column:1/-1}.duo{display:grid;grid-template-columns:1fr 1fr}
+.duo>div{display:flex;flex-direction:column}.duo>div+div{border-left:1px solid var(--line)}
+.duo h4{font:700 1.25rem "Bricolage Grotesque",sans-serif;margin:0}
+.wide>.in{padding-bottom:0}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.sk h3{font-size:1.15rem;padding-bottom:12px;margin-bottom:14px;border-bottom:3px solid var(--blue)}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font-size:.9rem}
+/* certs */
+.cert{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.cert:last-child{border-bottom:1px solid var(--line)}
+.cert b{font:700 1.25rem "Bricolage Grotesque",sans-serif;display:block}.cert span{color:var(--mute);font-size:.95rem}
+.cert time{font-weight:600;color:var(--blue)}
+/* about + contact */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}.about p{margin:0 0 16px;max-width:36em}
+.about .lead{font:700 clamp(1.5rem,2.6vw,2rem)/1.2 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:0}
+.contact{margin-top:96px;background:var(--ink);color:#fff;padding:80px 0 28px}
+.contact h2{font-size:clamp(2.2rem,5vw,3.6rem);max-width:12em}
+.contact p{color:#B9C7DE;margin:18px 0 30px}
+.soc{display:flex;gap:14px;flex-wrap:wrap}
+.soc .b2{margin:0}
+.contact small{display:block;margin-top:72px;padding-top:22px;border-top:1px solid rgba(255,255,255,.15);color:#8FA2C2;font-size:.9rem}
+@media (max-width:900px){.hero .w,.about{grid-template-columns:1fr;gap:40px}.ph{justify-self:start;width:260px}.grid,.duo{grid-template-columns:1fr}.duo>div+div{border-left:0;border-top:1px solid var(--line)}.sk{grid-template-columns:1fr 1fr}.top nav a:nth-child(n+4){display:none}}
+@media (max-width:560px){.w{padding:0 20px}.sk{grid-template-columns:1fr}.b2{margin:10px 0 0}.top nav a:nth-child(n+3){display:none}.cert{flex-direction:column;align-items:flex-start;gap:6px}section{padding-top:72px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bot{display:none}.btn,.card{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header class="top"><div class="w">
+<a class="logo" href="#top"><i>MF</i>Moda Fall</a>
 <nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#certifications">Certifications</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-<header class="hero">
-<div class="hero-top">
-<img class="photo" src="assets/photo-profil.jpg" alt="Portrait de Moda Fall" width="220" height="264">
-<div class="intro">
-<h1>Moda Fall<br>Étudiant en robotique</h1>
+<div class="hero" id="top">
+<div class="w">
+<div>
+<h1>Moda Fall<span>Étudiant en robotique</span></h1>
 <p>Licence Robotique, Université Numérique Cheikh Hamidou Kane. Je conçois et programme des robots mobiles, des drones et des bras articulés.</p>
-<div class="cta"><a class="btn" href="#projets">Voir mes projets</a><a class="btn2" href="#contact">Me contacter</a></div>
+<a class="btn b1" href="#projets">Voir mes projets</a><a class="btn b2" href="#contact">Me contacter</a>
 </div>
+<div class="ph"><img src="assets/photo-profil.jpg" alt="Portrait de Moda Fall" width="340" height="425"></div>
 </div>
-<svg class="track" viewBox="0 0 800 70" role="img" aria-label="Un petit robot suit une ligne tracée au sol">
-<path id="p" d="M0 40 C90 40 100 12 190 12 S300 58 400 50 S520 8 620 18 S720 52 800 36" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
-<g class="bot"><rect x="-13" y="-8" width="26" height="16" rx="3" fill="var(--sig)" stroke="var(--ink)" stroke-width="2"/><circle cx="-7" cy="9" r="3" fill="var(--ink)"/><circle cx="7" cy="9" r="3" fill="var(--ink)"/>
+<div class="w"><svg class="track" viewBox="0 0 1000 80" role="img" aria-label="Un petit robot suit une ligne tracée au sol">
+<path id="p" d="M0 48 C110 48 125 14 238 14 S375 68 500 58 S650 10 775 22 S900 62 1000 42" fill="none" stroke="#2457F5" stroke-width="5" stroke-linecap="round"/>
+<g class="bot"><rect x="-16" y="-10" width="32" height="20" rx="4" fill="#FFB400"/><circle cx="-9" cy="11" r="4" fill="#fff"/><circle cx="9" cy="11" r="4" fill="#fff"/><rect x="5" y="-5" width="7" height="7" rx="2" fill="#0B1B33"/>
 <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#p"/></animateMotion></g>
-</svg>
-</header>
+</svg></div>
+</div>
 
 <main>
-<section id="projets">
-<h2>Projets</h2>
+<section id="projets"><div class="w">
+<div class="head"><h2>Projets</h2><p>Du prototype matériel à la simulation, chaque projet va de l'idée à la réalisation.</p></div>
+<div class="grid">
 
-<article class="proj"><details>
-<summary><h3>Robot mobile Mecanum</h3></summary>
-<div class="body">
-<figure class="media has"><img src="assets/robot-mecanum.jpg" alt="Robot mobile omnidirectionnel à roues Mecanum commandé via une interface web" loading="lazy"><figcaption>Illustration du projet</figcaption></figure>
-<span class="st">Terminé</span>
-<p>Robot mobile omnidirectionnel à 4 roues Mecanum, piloté en Wi-Fi depuis une interface web (smartphone ou PC) et équipé d'une détection d'obstacles.</p>
-<dl><dt>Outils</dt><dd>ESP32, 2 drivers L298N, 4 moteurs JB37-520, 4 roues Mecanum, capteur ultrason HC-SR04</dd>
-<dt>Mon rôle</dt><dd>Hardware, montage et design</dd>
-<dt>Résultat</dt><dd>Pilotage Wi-Fi via une interface web, calibration PWM des moteurs et arrêt automatique devant un obstacle.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Conception-d-un-robot_mecanum-autonome" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</details></article>
+<article class="card"><img src="assets/robot-mecanum.jpg" alt="Robot mobile omnidirectionnel à roues Mecanum" loading="lazy"><div class="in">
+<span class="st">Terminé</span><h3>Robot mobile Mecanum</h3>
+<p>Robot omnidirectionnel à 4 roues Mecanum, piloté en Wi-Fi depuis une interface web (smartphone ou PC), avec détection d'obstacles.</p>
+<dl><dt>Outils</dt><dd>ESP32, 2 drivers L298N, 4 moteurs JB37-520, capteur ultrason HC-SR04</dd><dt>Mon rôle</dt><dd>Hardware, montage et design</dd><dt>Résultat</dt><dd>Pilotage Wi-Fi, calibration PWM des moteurs et arrêt automatique devant un obstacle.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Conception-d-un-robot_mecanum-autonome" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></article>
 
-<article class="proj"><details>
-<summary><h3>Drone quadricoptère</h3></summary>
-<div class="body">
-<figure class="media has"><img src="assets/drone-quadricoptere.jpg" alt="Quadricoptère en vol" loading="lazy"><figcaption>Illustration : ce projet est réalisé en simulation</figcaption></figure>
-<span class="st">Terminé</span>
-<p>Modélisation et commande en cascade (PID) d'un quadricoptère ESP-Drone en vol stationnaire, avec simulation 3D interactive sous MATLAB/Simulink.</p>
-<dl><dt>Outils</dt><dd>ESP-Drone, MATLAB, Simulink</dd>
-<dt>Mon rôle</dt><dd>Assemblage et tests</dd>
-<dt>Résultat</dt><dd>Simulation avec rafales de vent aléatoires et script d'évaluation de la robustesse (erreurs sur X, Y et Z).</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Drone_Quadicopter" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</details></article>
+<article class="card"><img src="assets/drone-quadricoptere.jpg" alt="Quadricoptère en vol" loading="lazy"><div class="in">
+<span class="st">Terminé</span><h3>Drone quadricoptère</h3>
+<p>Modélisation et commande en cascade (PID) d'un ESP-Drone en vol stationnaire, avec simulation 3D interactive.</p>
+<dl><dt>Outils</dt><dd>ESP-Drone, MATLAB, Simulink</dd><dt>Mon rôle</dt><dd>Assemblage et tests</dd><dt>Résultat</dt><dd>Simulation avec rafales de vent aléatoires et script d'évaluation de la robustesse (erreurs sur X, Y et Z).</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Drone_Quadicopter" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></article>
 
-<article class="proj"><details>
-<summary><h3>Robot suiveur de ligne</h3></summary>
-<div class="body">
-<figure class="media has"><img src="assets/robot-suiveur-ligne.jpg" alt="Robot mobile à deux roues avec capteur et carte électronique" loading="lazy"><figcaption>Illustration</figcaption></figure>
-<span class="st">Terminé</span>
-<p>Robot autonome capable de détecter une ligne tracée au sol et de corriger automatiquement sa trajectoire pour la suivre avec précision.</p>
-<dl><dt>Outils</dt><dd>Arduino UNO, capteurs infrarouges, pilote moteur, régulation simple</dd>
-<dt>Mon rôle</dt><dd>Câblage, programmation et réglages</dd>
-<dt>Résultat</dt><dd>Suivi de la ligne avec une vitesse et une précision satisfaisantes.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Robot-Suiveur-de-Ligne" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</details></article>
+<article class="card"><img src="assets/robot-suiveur-ligne.jpg" alt="Robot à deux roues avec capteur et carte électronique" loading="lazy"><div class="in">
+<span class="st">Terminé</span><h3>Robot suiveur de ligne</h3>
+<p>Robot autonome qui détecte une ligne tracée au sol et corrige sa trajectoire pour la suivre avec précision.</p>
+<dl><dt>Outils</dt><dd>Arduino UNO, capteurs infrarouges, pilote moteur</dd><dt>Mon rôle</dt><dd>Câblage, programmation et réglages</dd><dt>Résultat</dt><dd>Suivi de la ligne avec une vitesse et une précision satisfaisantes.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Robot-Suiveur-de-Ligne" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></article>
 
-<article class="proj"><details>
-<summary><h3>Bras robotique 5 axes</h3></summary>
-<div class="body">
-<figure class="media has"><img src="assets/bras-robotique.jpg" alt="Bras robotique à 5 axes imprimé en 3D, de couleur noire" loading="lazy"><figcaption>Illustration : photo du bras imprimé à venir</figcaption></figure>
-<p>Bras robotique à 5 axes, contrôlé à distance depuis un smartphone via Wi-Fi.</p>
-<dl><dt>Outils</dt><dd>Imprimante 3D Prusa i3, servomoteurs, alimentation, Arduino UNO Q, interface web</dd>
-<dt>Mon rôle</dt><dd>De l'idée à la réalisation</dd>
-<dt>Résultat</dt><dd>Bras robotique à 5 axes, contrôlé à distance depuis un smartphone via Wi-Fi.</dd>
-<dt>Objectif</dt><dd>Réaliser des tâches de pick and place et des tâches automatiques programmées.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Bras_Robotique" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</details></article>
+<article class="card"><img src="assets/bras-robotique.jpg" alt="Bras robotique à 5 axes imprimé en 3D" loading="lazy"><div class="in">
+<span class="st">En cours</span><h3>Bras robotique 5 axes</h3>
+<p>Bras à 5 axes imprimé en 3D, contrôlé à distance depuis un smartphone via Wi-Fi.</p>
+<dl><dt>Outils</dt><dd>Imprimante 3D Prusa i3, servomoteurs, Arduino UNO Q, interface web</dd><dt>Mon rôle</dt><dd>De l'idée à la réalisation</dd><dt>Objectif</dt><dd>Réaliser des tâches de pick and place et des tâches automatiques programmées.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Bras_Robotique" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></article>
 
-<article class="proj"><details>
-<summary><h3>Simulation ROS 2 et Gazebo</h3></summary>
-<div class="body">
-<figure class="media has"><img src="assets/ros2-gazebo.jpg" alt="Simulation d'un robot sous ROS 2 avec cartographie et capteurs" loading="lazy"><figcaption>Illustration de la simulation</figcaption></figure>
+<article class="card wide"><div class="duo" style="grid-template-columns:1fr"><div style="display:grid;grid-template-columns:1fr 1fr">
+<img src="assets/ros2-gazebo.jpg" alt="Simulation d'un robot sous ROS 2 avec cartographie et capteurs" loading="lazy" style="height:100%;min-height:260px"><div class="in">
+<span class="st">Terminé</span><h3>Simulation ROS 2 et Gazebo</h3>
 <p>Simulation d'un robot sous ROS 2 dans l'environnement Gazebo.</p>
-<dl><dt>Outils</dt><dd>ROS 2, Gazebo</dd>
-<dt>Mon rôle</dt><dd>Réalisation complète du projet</dd>
-<dt>Résultat</dt><dd>Robot simulé sous Gazebo, avec déplacement et capteurs.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/ROS2_Gazebo" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</details></article>
+<dl><dt>Outils</dt><dd>ROS 2, Gazebo</dd><dt>Mon rôle</dt><dd>Réalisation complète</dd><dt>Résultat</dt><dd>Robot simulé avec déplacement et capteurs.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/ROS2_Gazebo" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></div></div></article>
 
-<article class="proj"><details>
-<summary><h3>Computer Vision</h3></summary>
-<div class="body">
-<p>Projets de vision par ordinateur avec OpenCV : détection de visages et détection d'objets en temps réel.</p>
-<div class="sub">
-<h4>Détection de visages</h4>
-<figure class="media has"><img src="assets/detection-visages.jpg" alt="Illustration de la détection et de l'analyse de visages" loading="lazy"><figcaption>Illustration : détection de visages</figcaption></figure>
-<dl><dt>Outils</dt><dd>OpenCV, Python, Haar Cascade</dd>
-<dt>Mon rôle</dt><dd>Réalisation complète du projet</dd>
-<dt>Résultat</dt><dd>Détection de visages en temps réel à partir de la webcam.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Detection-Visages-OpenCV" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-<div class="sub">
-<h4>Détection d'objets</h4>
-<figure class="media has"><img src="assets/detection-objets.jpg" alt="Détection d'objets en temps réel : personnes, voitures, feux de circulation et chien dans une rue" loading="lazy"><figcaption>Illustration : exemple de détection d'objets</figcaption></figure>
-<dl><dt>Outils</dt><dd>YOLOv8, OpenCV, Python</dd>
-<dt>Mon rôle</dt><dd>Réalisation complète du projet</dd>
-<dt>Résultat</dt><dd>Détection d'objets en temps réel avec nom de la classe et niveau de confiance.</dd>
-<dt>Code</dt><dd><a href="https://github.com/fallmoda22-web/Detection-Objets-YOLO" target="_blank" rel="noopener">Voir le dépôt sur GitHub</a></dd></dl>
-</div>
-</div>
-</details></article>
-</section>
+<article class="card wide"><div class="in"><span class="st">Terminé</span><h3>Vision par ordinateur</h3><p>Deux projets OpenCV de détection en temps réel.</p></div>
+<div class="duo">
+<div><img src="assets/detection-visages.jpg" alt="Détection et analyse de visages" loading="lazy"><div class="in"><h4>Détection de visages</h4>
+<dl style="margin-top:14px"><dt>Outils</dt><dd>OpenCV, Python, Haar Cascade</dd><dt>Résultat</dt><dd>Détection de visages en temps réel depuis la webcam.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Detection-Visages-OpenCV" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></div>
+<div><img src="assets/detection-objets.jpg" alt="Détection d'objets : personnes, voitures, feux et chien dans une rue" loading="lazy"><div class="in"><h4>Détection d'objets</h4>
+<dl style="margin-top:14px"><dt>Outils</dt><dd>YOLOv8, OpenCV, Python</dd><dt>Résultat</dt><dd>Détection en temps réel avec nom de la classe et niveau de confiance.</dd></dl>
+<a class="gh" href="https://github.com/fallmoda22-web/Detection-Objets-YOLO" target="_blank" rel="noopener">Voir le code sur GitHub</a></div></div>
+</div></article>
 
-<section id="competences">
-<h2>Compétences</h2>
-<div class="skills">
+</div></div></section>
+
+<section id="competences"><div class="w">
+<div class="head"><h2>Compétences</h2></div>
+<div class="sk">
 <div><h3>Programmation</h3><ul class="tags"><li>C/C++ (Arduino, ESP32)</li><li>MATLAB</li><li>Simulink</li><li>Interface web</li></ul></div>
-<div><h3>Électronique</h3><ul class="tags"><li>Arduino UNO</li><li>ESP32</li><li>Drivers L298N</li><li>Moteurs JB37-520</li><li>Servomoteurs</li><li>Capteur HC-SR04</li><li>Capteurs infrarouges</li><li>Wi-Fi</li></ul></div>
+<div><h3>Électronique</h3><ul class="tags"><li>Arduino UNO</li><li>ESP32</li><li>Drivers L298N</li><li>Moteurs JB37-520</li><li>Servomoteurs</li><li>HC-SR04</li><li>Capteurs infrarouges</li><li>Wi-Fi</li></ul></div>
 <div><h3>Mécanique et conception</h3><ul class="tags"><li>Conception de pièces</li><li>Impression 3D (Prusa i3)</li><li>Roues Mecanum</li><li>Bras articulés</li></ul></div>
 <div><h3>Commande et outils</h3><ul class="tags"><li>ROS 2</li><li>Gazebo</li><li>PID en cascade</li><li>Calibration PWM</li><li>Simulation 3D</li><li>Détection d'obstacles</li><li>Git et GitHub</li></ul></div>
-</div>
-</section>
+</div></div></section>
 
-<section id="certifications">
-<h2>Certifications</h2>
+<section id="certifications"><div class="w">
+<div class="head"><h2>Certifications</h2></div>
 <div class="cert"><div><b>Global MOOC on the Ethics of AI</b><span>UNESCO &amp; LG AI Research – Coursera</span></div><time>2026</time></div>
 <div class="cert"><div><b>Elements of AI</b><span>University of Helsinki &amp; MinnaLearn</span></div><time>2026</time></div>
 <div class="cert"><div><b>Certificat en développement Python</b><span>FORCE-N – UN-CHK &amp; Mastercard Foundation</span></div><time>2026</time></div>
-</section>
+</div></section>
 
-<section id="apropos">
-<h2>À propos</h2>
+<section id="apropos"><div class="w">
+<div class="head"><h2>À propos</h2></div>
 <div class="about">
-<p>Étudiant en Licence Robotique à l'Université Numérique Cheikh Hamidou Kane, je suis passionné par la technologie. À travers mes projets de robots mobiles, de drone et de bras robotique, j'apprends à passer de l'idée à la réalisation.</p>
-<p>Je suis prêt à relever les défis de l'industrie 4.0 en Afrique.</p>
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact</h2>
-<a class="btn" href="mailto:fallmoda22@gmail.com">Envoyer un e-mail</a>
-<div class="links"><a href="https://github.com/fallmoda22-web" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/moda-fall-95a874344" target="_blank" rel="noopener">LinkedIn</a></div>
-</section>
+<p class="lead">Passer de l'idée à la réalisation, c'est ce qui me passionne en robotique.</p>
+<div><p>Étudiant en Licence Robotique à l'Université Numérique Cheikh Hamidou Kane, je suis passionné par la technologie. À travers mes projets de robots mobiles, de drone et de bras robotique, j'apprends à passer de l'idée à la réalisation.</p>
+<p>Je suis prêt à relever les défis de l'industrie 4.0 en Afrique.</p></div>
+</div></div></section>
 </main>
-<footer>© 2026 Moda Fall. Licence Robotique, Université Numérique Cheikh Hamidou Kane.</footer>
-</div>
+
+<footer class="contact" id="contact"><div class="w">
+<h2>Travaillons ensemble</h2>
+<p>Un stage, un projet, une question : écrivez-moi.</p>
+<div class="soc"><a class="btn b1" href="mailto:fallmoda22@gmail.com">Envoyer un e-mail</a><a class="btn b2" href="https://github.com/fallmoda22-web" target="_blank" rel="noopener">GitHub</a><a class="btn b2" href="https://www.linkedin.com/in/moda-fall-95a874344" target="_blank" rel="noopener">LinkedIn</a></div>
+<small>© 2026 Moda Fall. Licence Robotique, Université Numérique Cheikh Hamidou Kane.</small>
+</div></footer>
 </body>
 </html>
